@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>John Pork's Game Hub</title>
+    <style>
+        body { background: #000; color: #2ecc71; font-family: sans-serif; text-align: center; padding: 50px; }
+        .pork-img { width: 120px; border-radius: 50%; border: 3px solid #2ecc71; }
+        .game-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; max-width: 800px; margin: 30px auto; }
+        .game-card { background: #1a1a1a; padding: 20px; border: 2px solid #333; border-radius: 10px; transition: 0.3s; cursor: pointer; }
+        .game-card:hover { border-color: #2ecc71; transform: scale(1.05); }
+        h1 { letter-spacing: 5px; text-shadow: 0 0 10px #2ecc71; }
+        button { background: #2ecc71; border: none; padding: 10px 20px; font-weight: bold; cursor: pointer; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <img src="https://i.kym-cdn.com/entries/icons/original/000/043/533/john_pork_calling.jpg" class="pork-img">
+    <h1>JP GAME HUB</h1>
+    <div class="game-grid">
+        <div class="game-card" onclick="launch('https://cdn.jsdelivr.net/gh/bubbls/ports@main/midnight-shift/index.html')">
+            <h3>Midnight Shift</h3>
+            <p>Horror / Unity</p>
+            <button>PLAY</button>
+        </div>
+        
+        <div class="game-card" onclick="launch('YOUR_OTHER_GAME_URL_HERE')">
+            <h3>Santy</h3>
+            <p>Horror</p>
+            <button>PLAY</button>
+        </div>
+    </div>
+
+    <script>
+        function launch(url) {
+            var win = window.open("", "_blank");
+            win.location.href = url;
+        }
+    </script>
+</body>
+</html>
